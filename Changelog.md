@@ -2,7 +2,9 @@
 
 All notable changes to `problem_details` are documented here. Breaking changes are marked with ⚠️.
 
-## [Unreleased]
+## [Unreleased] ⚠️
+
+- ⚠️ Updated `utoipa` to 6. `ProblemDetails` now implements `utoipa` 6's `ToSchema`, and the `utoipa` feature requires Rust 1.88+ (the rest of the crate still builds on 1.85).
 
 ## [0.11.0] - 2026-10-16
 
