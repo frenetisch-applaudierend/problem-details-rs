@@ -72,10 +72,11 @@ jobs:
     - uses: taiki-e/install-action@cargo-hack
     # Dev-dependencies (tokio, utoipa-axum, the actix-web dev-dep) require a
     # newer rustc than the library itself, so the MSRV only covers --no-dev-deps.
+    # utoipa 6 requires Rust 1.88, so the `utoipa` feature is exempt as well.
     - name: Build each feature in isolation
-      run: cargo hack --each-feature --no-dev-deps build --verbose
+      run: cargo hack --each-feature --exclude-features utoipa --no-dev-deps build --verbose
     - name: Build all features together
-      run: cargo build --verbose --all-features
+      run: cargo build --verbose --features serde,json,xml,axum,poem,actix
 
   package:
     name: Package

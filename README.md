@@ -109,7 +109,7 @@ If you need dynamic extensions, you can use a `HashMap` as extensions object.
 - **actix**: Enables integration with the [`actix-web`](https://crates.io/crates/actix-web) web framework, allowing to
              return `ProblemDetails` as errors.
 - **utoipa**: Enables integration with the [`utoipa`](https://crates.io/crates/utoipa) OpenAPI schema generator, allowing to
-             use `ProblemDetails` as response type.
+             use `ProblemDetails` as response type. Requires Rust 1.88+.
 
 > [!NOTE]
 > The **axum**, **poem** and **actix** integrations must be paired with either **json** or **xml** to do anything useful.
